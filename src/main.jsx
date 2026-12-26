@@ -338,8 +338,7 @@ function App() {
               </h1>
 
               <p className="hero-intro">
-                I&apos;m Rohit — a{' '}
-                <strong>Computer Engineering student and freelance software developer</strong>{' '}
+                A <strong>Computer Engineering student and freelance software developer</strong>{' '}
                 focused on building practical technology solutions. I work on custom web platforms,
                 AI-powered systems, and software-hardware integration. I enjoy exploring new
                 technologies, solving real-world problems, and turning ideas into functional
