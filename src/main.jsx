@@ -209,19 +209,13 @@ function App() {
     }
     return 0;
   });
-  const [theme, setTheme] = useState(() => {
-    if (typeof window !== 'undefined') {
-      return localStorage.getItem('portfolio-theme') || 'dark';
-    }
-    return 'dark';
-  });
+  const [theme, setTheme] = useState('dark');
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('portfolio-theme', theme);
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     if (metaTheme) {
-      metaTheme.setAttribute('content', theme === 'light' ? '#f8fafc' : '#08090d');
+      metaTheme.setAttribute('content', theme === 'light' ? '#f4f7f5' : '#08090d');
     }
   }, [theme]);
 
