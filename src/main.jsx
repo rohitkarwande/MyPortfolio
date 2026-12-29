@@ -133,6 +133,13 @@ const experiences = [
       'Developing custom software solutions across web, mobile, and desktop platforms, including hardware-software integration. Working directly with clients to understand their needs and build practical software solutions, from business applications and platforms to industrial monitoring and automation systems.'
   },
   {
+    date: 'APR 2026 — JUL 2026',
+    role: 'Full Stack Developer Intern',
+    org: 'TIES',
+    description:
+      'Contributed to the development and enhancement of a full-stack web application by implementing a bulk data upload module. Worked on frontend and backend integration, improving application functionality, supporting efficient data handling, and ensuring a smooth and user-friendly experience through responsive interface development.'
+  },
+  {
     date: 'STUDENT LEADERSHIP',
     role: 'Organising Head',
     org: 'CSI VIT',
@@ -338,11 +345,11 @@ function App() {
               </h1>
 
               <p className="hero-intro">
-                A <strong>Computer Engineering student and freelance software developer</strong>{' '}
-                focused on building practical technology solutions. I work on custom web platforms,
-                AI-powered systems, and software-hardware integration. I enjoy exploring new
-                technologies, solving real-world problems, and turning ideas into functional
-                solutions.
+                I&apos;m a <strong>Computer Engineering student and freelance software developer</strong>{' '}
+                who enjoys building things from scratch. I use AI to help me build products faster,
+                but I also focus on understanding the logic behind the code and how things actually
+                work. I enjoy turning business needs into software solutions that solve real
+                problems and help businesses grow.
               </p>
             </div>
 
@@ -411,18 +418,12 @@ function App() {
 
             <div className="about-copy reveal">
               <p className="lead-copy">
-                I like understanding how things work — and then building something useful with that
-                understanding.
+                I like solving problems, understanding the logic, and building things from scratch.
               </p>
               <p>
                 I&apos;m pursuing Computer Engineering at Viva Institute of Technology, Mumbai
                 University. Alongside my studies, I work as an Associate Trainee at Azyntrex Pvt.
                 Ltd. and take on freelance software projects for businesses and industrial clients.
-              </p>
-              <p>
-                I focus on understanding client requirements, translating ideas into effective
-                technical solutions, and developing reliable software that addresses practical
-                business challenges.
               </p>
 
               <div className="social-row">
