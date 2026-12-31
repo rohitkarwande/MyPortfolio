@@ -4,6 +4,8 @@ import {
   ArrowUp,
   ArrowUpRight,
   Award,
+  ChevronLeft,
+  ChevronRight,
   Code2,
   Cpu,
   Database,
@@ -12,6 +14,7 @@ import {
   FileUser,
   Github,
   Globe2,
+  Images,
   Layers,
   Linkedin,
   Mail,
@@ -31,7 +34,41 @@ const freelanceProjects = [
     description:
       'Developed a desktop application using Electron, React, and TypeScript for real-time monitoring and visualization of temperature readings from 32+ industrial sensors via Modbus TCP communication.',
     stack: ['Electron', 'React', 'TypeScript', 'Modbus TCP'],
-    accent: 'amber'
+    accent: 'amber',
+    images: [
+      {
+        src: '/projects/industrial-temp-monitoring/01-live-monitoring.jpg',
+        caption: 'Live Monitoring — Phase Electrical Currents, Timer & Dimmer Controls'
+      },
+      {
+        src: '/projects/industrial-temp-monitoring/02-temperature-points.jpg',
+        caption: 'Dashboard — 48 Active Temperature Points (TEMP_1..TEMP_48)'
+      },
+      {
+        src: '/projects/industrial-temp-monitoring/03-trend-curves-logs.jpg',
+        caption: 'Temperature Rise Trend Curves (°C) & Periodic Report Log Table'
+      },
+      {
+        src: '/projects/industrial-temp-monitoring/04-step1-customer.jpg',
+        caption: 'Configure New Test — Step 1: Customer Details'
+      },
+      {
+        src: '/projects/industrial-temp-monitoring/05-step2-equipment.jpg',
+        caption: 'Configure New Test — Step 2: Equipment Details'
+      },
+      {
+        src: '/projects/industrial-temp-monitoring/06-step3-specification.jpg',
+        caption: 'Configure New Test — Step 3: Test Specification & Operating Parameters'
+      },
+      {
+        src: '/projects/industrial-temp-monitoring/07-step4-test-object.jpg',
+        caption: 'Configure New Test — Step 4: Test Object Details'
+      },
+      {
+        src: '/projects/industrial-temp-monitoring/08-configuration-review.jpg',
+        caption: 'Test Configuration Review — Read-Only Preview'
+      }
+    ]
   },
   {
     number: '02',
@@ -40,7 +77,21 @@ const freelanceProjects = [
     description:
       'Built a desktop application to control and monitor programmable electronic loads via RS485 Modbus RTU, featuring real-time voltage and current monitoring, live graphs, configurable test sequences, SQLite-based test logging, and automated PDF report generation.',
     stack: ['Electron', 'React', 'TypeScript', 'RS485 Modbus RTU', 'SQLite'],
-    accent: 'emerald'
+    accent: 'emerald',
+    images: [
+      {
+        src: '/projects/electronic-load-monitoring/01-control-dashboard.jpg',
+        caption: 'Control Dashboard — Real-Time V-I Telemetry Trend Graph & Load Setpoints'
+      },
+      {
+        src: '/projects/electronic-load-monitoring/02-session-history.jpg',
+        caption: 'Test Session History & Automated PDF Report Generator'
+      },
+      {
+        src: '/projects/electronic-load-monitoring/03-pdf-report-preview.jpg',
+        caption: 'SCADA Test Report & Telemetry Summary Preview'
+      }
+    ]
   },
   {
     number: '03',
@@ -49,7 +100,25 @@ const freelanceProjects = [
     description:
       'Built a custom lead-finding platform for a cosmetics manufacturer to discover and map local cosmetic shops and salons across districts, providing verified contact details, territory mapping, and client tracking to expand their retail distribution network.',
     stack: ['React', 'Node.js', 'Mapping APIs', 'Client Tracking'],
-    accent: 'cyan'
+    accent: 'cyan',
+    images: [
+      {
+        src: '/projects/cosmetic-distributors/01-search-portal.png',
+        caption: 'CosmeticSupply Portal — Live B2B Distributor & Wholesaler Search'
+      },
+      {
+        src: '/projects/cosmetic-distributors/02-results-filters.png',
+        caption: 'Search Analytics — Store Counts, Category Breakdown & Multi-Criteria Filters'
+      },
+      {
+        src: '/projects/cosmetic-distributors/03-leads-table.png',
+        caption: 'Verified Leads & Clients Directory with WhatsApp Campaign & Bulk Forward'
+      },
+      {
+        src: '/projects/cosmetic-distributors/04-client-network-map.jpg',
+        caption: 'Owner Client Map — District-Wise Territory & Client Network Mapping'
+      }
+    ]
   }
 ];
 
@@ -64,7 +133,41 @@ const projects = [
     stack: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Socket.IO', 'TanStack Query'],
     link: 'https://drskart.tech',
     github: 'https://github.com/rohitkarwande/DkartMain',
-    accent: 'indigo'
+    accent: 'indigo',
+    images: [
+      {
+        src: '/projects/drskart/01-marketplace-hero.jpg',
+        caption: 'Marketplace Home — Featured Medical Equipment & Verified Brands'
+      },
+      {
+        src: '/projects/drskart/02-categories-listings.jpg',
+        caption: 'Browse by Category & Latest Equipment Listings'
+      },
+      {
+        src: '/projects/drskart/03-auth-login.jpg',
+        caption: 'Authentication Portal — Email, Phone & Google OAuth Login'
+      },
+      {
+        src: '/projects/drskart/04-dashboard-overview.jpg',
+        caption: 'Role-Based Dashboard — Listings, Views, Clicks & Banner Analytics'
+      },
+      {
+        src: '/projects/drskart/05-list-equipment.jpg',
+        caption: 'Seller Onboarding — 5-Step Equipment Listing Wizard'
+      },
+      {
+        src: '/projects/drskart/06-inquiries.png',
+        caption: 'Inquiries Management — Incoming Buyer Leads & Seller Requests'
+      },
+      {
+        src: '/projects/drskart/07-realtime-chat.png',
+        caption: 'Real-Time In-App Chat (Socket.IO) & Lock Deal Negotiation'
+      },
+      {
+        src: '/projects/drskart/08-book-service.png',
+        caption: 'Equipment Service Booking — Maintenance, Calibration & Repair'
+      }
+    ]
   },
   {
     number: '02',
@@ -74,7 +177,17 @@ const projects = [
     description:
       'An AI-based traffic management system that uses computer vision to detect, classify, and count vehicles across a four-way intersection. It dynamically adjusts traffic signal timings based on vehicle density and type to improve traffic flow. The system also features a real-time web dashboard for monitoring traffic conditions, tracking signal timings, and managing emergency vehicle priority.',
     stack: ['Python', 'YOLOv8', 'OpenCV', 'Flask', 'Socket.IO'],
-    accent: 'emerald'
+    accent: 'emerald',
+    images: [
+      {
+        src: '/projects/vahangati/01-traffic-dashboard.jpg',
+        caption: 'Smart Traffic Control System — Four-Way Intersection View & Live Traffic Volume'
+      },
+      {
+        src: '/projects/vahangati/02-vehicle-detection.jpg',
+        caption: 'YOLOv8 Four-Way Vehicle Detection & Density Counting Snapshot'
+      }
+    ]
   },
   {
     number: '03',
@@ -84,7 +197,25 @@ const projects = [
     description:
       'VittaDrishti is an AI-powered financial platform that integrates market data, financial analysis, and intelligent data processing into a unified web application. It focuses on making financial information easier to explore and understand through interactive visualizations, AI-assisted research, and data-driven analysis.',
     stack: ['React', 'FastAPI', 'Python', 'RAG', 'PyPortfolioOpt'],
-    accent: 'cyan'
+    accent: 'cyan',
+    images: [
+      {
+        src: '/projects/vittadrishti/01-dashboard.jpg',
+        caption: 'VittaDrishti Intelligence Dashboard — Live Market Pulse & Intraday Stream'
+      },
+      {
+        src: '/projects/vittadrishti/02-market-intelligence.jpg',
+        caption: 'Market Intelligence — Deep Context Synthesis Terminal & Stock Analyzer'
+      },
+      {
+        src: '/projects/vittadrishti/03-news-feed.jpg',
+        caption: 'Market News Feed — Real-Time Sentiment Analysis & Global Narrative'
+      },
+      {
+        src: '/projects/vittadrishti/04-ai-assistant.jpg',
+        caption: 'AI Intelligence Assistant — RAG-Powered Financial Research Chat'
+      }
+    ]
   }
 ];
 
@@ -205,6 +336,7 @@ function WhatsAppIcon({ size = 17 }) {
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [gallery, setGallery] = useState(null);
   const [cardOffset, setCardOffset] = useState({ x: 0, rot: 0 });
   const fullHeadline = "I'm Rohit Karwande.";
   const [typedCount, setTypedCount] = useState(() => {
@@ -227,6 +359,37 @@ function App() {
   }, [theme]);
 
   const toggleTheme = () => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
+
+  useEffect(() => {
+    if (!gallery) return undefined;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        setGallery(null);
+      } else if (e.key === 'ArrowRight') {
+        setGallery((prev) =>
+          prev ? { ...prev, index: (prev.index + 1) % prev.project.images.length } : null
+        );
+      } else if (e.key === 'ArrowLeft') {
+        setGallery((prev) =>
+          prev
+            ? {
+                ...prev,
+                index: (prev.index - 1 + prev.project.images.length) % prev.project.images.length
+              }
+            : null
+        );
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [gallery]);
 
   const handleCardMouseMove = (e) => {
     const rect = e.currentTarget.getBoundingClientRect();
@@ -511,6 +674,28 @@ function App() {
                     <span className="project-year">{project.year}</span>
                   </div>
 
+                  {project.images?.length > 0 && (
+                    <button
+                      type="button"
+                      className="project-preview"
+                      onClick={() => setGallery({ project, index: 0 })}
+                      aria-label={`View ${project.name} screenshots`}
+                    >
+                      <img
+                        src={project.images[0].src}
+                        alt={project.images[0].caption || project.name}
+                        loading="lazy"
+                      />
+                      <span className="project-preview-badge">
+                        <Images size={13} />
+                        <span>
+                          {project.images.length}{' '}
+                          {project.images.length === 1 ? 'Image' : 'Images'}
+                        </span>
+                      </span>
+                    </button>
+                  )}
+
                   <h3>{project.name}</h3>
                   <p className="project-desc">{project.description}</p>
 
@@ -519,6 +704,23 @@ function App() {
                       <span key={tag}>{tag}</span>
                     ))}
                   </div>
+
+                  {project.images?.length > 0 && (
+                    <div className="project-foot">
+                      <div className="project-links">
+                        <button
+                          type="button"
+                          className="project-gallery-btn"
+                          onClick={() => setGallery({ project, index: 0 })}
+                        >
+                          <Images size={15} />
+                          <span>
+                            View {project.images.length === 1 ? 'Image' : `Images (${project.images.length})`}
+                          </span>
+                        </button>
+                      </div>
+                    </div>
+                  )}
                 </article>
               ))}
             </div>
@@ -570,6 +772,28 @@ function App() {
                     </div>
                   </div>
 
+                  {project.images?.length > 0 && (
+                    <button
+                      type="button"
+                      className="project-preview"
+                      onClick={() => setGallery({ project, index: 0 })}
+                      aria-label={`View ${project.name} screenshots`}
+                    >
+                      <img
+                        src={project.images[0].src}
+                        alt={project.images[0].caption || project.name}
+                        loading="lazy"
+                      />
+                      <span className="project-preview-badge">
+                        <Images size={13} />
+                        <span>
+                          {project.images.length}{' '}
+                          {project.images.length === 1 ? 'Image' : 'Images'}
+                        </span>
+                      </span>
+                    </button>
+                  )}
+
                   <h3>{project.name}</h3>
                   <p className="project-desc">{project.description}</p>
 
@@ -579,9 +803,21 @@ function App() {
                     ))}
                   </div>
 
-                  {(project.link || project.github) && (
+                  {(project.link || project.github || project.images?.length > 0) && (
                     <div className="project-foot">
                       <div className="project-links">
+                        {project.images?.length > 0 && (
+                          <button
+                            type="button"
+                            className="project-gallery-btn"
+                            onClick={() => setGallery({ project, index: 0 })}
+                          >
+                            <Images size={15} />
+                            <span>
+                              View {project.images.length === 1 ? 'Image' : `Images (${project.images.length})`}
+                            </span>
+                          </button>
+                        )}
                         {project.link && (
                           <a href={project.link} target="_blank" rel="noreferrer">
                             <span>Live project</span>
@@ -713,7 +949,7 @@ function App() {
                     rel="noreferrer"
                   >
                     <WhatsAppIcon size={17} />
-                    <span>+91 9021216657</span>
+                    <span>WhatsApp</span>
                     <ArrowUpRight size={15} />
                   </a>
                   <a
@@ -772,6 +1008,96 @@ function App() {
           </a>
         </div>
       </footer>
+
+      {gallery && (
+        <div
+          className="lightbox-backdrop"
+          role="dialog"
+          aria-modal="true"
+          aria-label={`${gallery.project.name} screenshots`}
+          onClick={() => setGallery(null)}
+        >
+          <div className="lightbox-dialog" onClick={(e) => e.stopPropagation()}>
+            <div className="lightbox-header">
+              <div className="lightbox-title-wrap">
+                <span className="lightbox-counter">
+                  {gallery.index + 1} / {gallery.project.images.length}
+                </span>
+                <h3>{gallery.project.name}</h3>
+              </div>
+              <button
+                type="button"
+                className="lightbox-close"
+                onClick={() => setGallery(null)}
+                aria-label="Close gallery"
+              >
+                <X size={20} />
+              </button>
+            </div>
+
+            <div className="lightbox-stage">
+              {gallery.project.images.length > 1 && (
+                <button
+                  type="button"
+                  className="lightbox-nav lightbox-prev"
+                  onClick={() =>
+                    setGallery((prev) => ({
+                      ...prev,
+                      index:
+                        (prev.index - 1 + prev.project.images.length) %
+                        prev.project.images.length
+                    }))
+                  }
+                  aria-label="Previous screenshot"
+                >
+                  <ChevronLeft size={22} />
+                </button>
+              )}
+
+              <img
+                src={gallery.project.images[gallery.index].src}
+                alt={gallery.project.images[gallery.index].caption || gallery.project.name}
+              />
+
+              {gallery.project.images.length > 1 && (
+                <button
+                  type="button"
+                  className="lightbox-nav lightbox-next"
+                  onClick={() =>
+                    setGallery((prev) => ({
+                      ...prev,
+                      index: (prev.index + 1) % prev.project.images.length
+                    }))
+                  }
+                  aria-label="Next screenshot"
+                >
+                  <ChevronRight size={22} />
+                </button>
+              )}
+            </div>
+
+            {gallery.project.images[gallery.index].caption && (
+              <p className="lightbox-caption">{gallery.project.images[gallery.index].caption}</p>
+            )}
+
+            {gallery.project.images.length > 1 && (
+              <div className="lightbox-thumbs">
+                {gallery.project.images.map((img, idx) => (
+                  <button
+                    type="button"
+                    key={img.src}
+                    className={`lightbox-thumb ${idx === gallery.index ? 'active' : ''}`}
+                    onClick={() => setGallery((prev) => ({ ...prev, index: idx }))}
+                    aria-label={`View screenshot ${idx + 1}`}
+                  >
+                    <img src={img.src} alt={img.caption || `Screenshot ${idx + 1}`} />
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+        </div>
+      )}
     </div>
   );
 }
